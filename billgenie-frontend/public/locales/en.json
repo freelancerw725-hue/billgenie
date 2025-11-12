@@ -1,0 +1,103 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "auth": {
+    "signup": "Sign up",
+    "login": "Log in",
+    "logout": "Log out",
+    "phone": "Phone Number",
+    "otp": "OTP",
+    "verify": "Verify",
+    "welcome": "Welcome",
+    "forgotPassword": "Forgot Password?"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "todaySales": "Today's Sales",
+    "dueInvoices": "Due Invoices",
+    "lowStock": "Low Stock",
+    "quickActions": "Quick Actions",
+    "newInvoice": "New Invoice"
+  },
+  "invoice": {
+    "create": "Create Invoice",
+    "edit": "Edit Invoice",
+    "sendWhatsapp": "Send via WhatsApp",
+    "paid": "Paid",
+    "pending": "Pending",
+    "overdue": "Overdue",
+    "total": "Total",
+    "dueDate": "Due Date",
+    "invoiceNo": "Invoice No.",
+    "customer": "Customer",
+    "items": "Items",
+    "quantity": "Quantity",
+    "price": "Price",
+    "tax": "Tax",
+    "discount": "Discount",
+    "subtotal": "Subtotal",
+    "paymentLink": "Payment Link",
+    "reminder": "Payment Reminder"
+  },
+  "products": {
+    "title": "Products",
+    "addProduct": "Add Product",
+    "name": "Product Name",
+    "sku": "SKU",
+    "hsn": "HSN",
+    "stock": "Stock",
+    "price": "Price",
+    "batch": "Batch",
+    "expiry": "Expiry",
+    "lowStockAlert": "Low Stock Alert"
+  },
+  "customers": {
+    "title": "Customers",
+    "addCustomer": "Add Customer",
+    "name": "Name",
+    "phone": "Phone",
+    "gstin": "GSTIN",
+    "creditLimit": "Credit Limit",
+    "ledger": "Ledger",
+    "sendReminder": "Send Reminder"
+  },
+  "reports": {
+    "title": "Reports",
+    "sales": "Sales Report",
+    "profitLoss": "Profit & Loss",
+    "balanceSheet": "Balance Sheet",
+    "export": "Export",
+    "fromDate": "From Date",
+    "toDate": "To Date",
+    "branch": "Branch"
+  },
+  "settings": {
+    "title": "Settings",
+    "businessInfo": "Business Info",
+    "paymentGateway": "Payment Gateway",
+    "languages": "Languages",
+    "english": "English",
+    "hindi": "Hindi",
+    "bhojpuri": "Bhojpuri",
+    "notifications": "Notifications",
+    "security": "Security"
+  },
+  "navigation": {
+    "home": "Home",
+    "invoices": "Invoices",
+    "products": "Products",
+    "customers": "Customers",
+    "reports": "Reports",
+    "settings": "Settings"
+  }
+}

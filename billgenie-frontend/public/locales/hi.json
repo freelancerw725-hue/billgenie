@@ -1,0 +1,103 @@
+{
+  "common": {
+    "save": "सेव करें",
+    "cancel": "रद्द करें",
+    "delete": "मिटाएं",
+    "edit": "संपादित करें",
+    "add": "जोड़ें",
+    "search": "खोजें",
+    "filter": "फिल्टर",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता"
+  },
+  "auth": {
+    "signup": "साइन अप",
+    "login": "लॉग इन",
+    "logout": "लॉग आउट",
+    "phone": "फोन नंबर",
+    "otp": "ओटीपी",
+    "verify": "सत्यापित करें",
+    "welcome": "स्वागत है",
+    "forgotPassword": "पासवर्ड भूल गए?"
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "todaySales": "आज की बिक्री",
+    "dueInvoices": "बकाया इनवॉइस",
+    "lowStock": "कम स्टॉक",
+    "quickActions": "त्वरित कार्य",
+    "newInvoice": "नया इनवॉइस"
+  },
+  "invoice": {
+    "create": "इनवॉइस बनाएं",
+    "edit": "इनवॉइस संपादित करें",
+    "sendWhatsapp": "WhatsApp पर भेजें",
+    "paid": "भुगतान हो गया",
+    "pending": "लंबित",
+    "overdue": "अतिदेय",
+    "total": "कुल",
+    "dueDate": "नियत तारीख",
+    "invoiceNo": "इनवॉइस संख्या",
+    "customer": "ग्राहक",
+    "items": "आइटम",
+    "quantity": "मात्रा",
+    "price": "मूल्य",
+    "tax": "कर",
+    "discount": "छूट",
+    "subtotal": "उप-योग",
+    "paymentLink": "भुगतान लिंक",
+    "reminder": "भुगतान अनुस्मारक"
+  },
+  "products": {
+    "title": "उत्पाद",
+    "addProduct": "उत्पाद जोड़ें",
+    "name": "उत्पाद नाम",
+    "sku": "एसकेयू",
+    "hsn": "एचएसएन",
+    "stock": "स्टॉक",
+    "price": "मूल्य",
+    "batch": "बैच",
+    "expiry": "समाप्ति",
+    "lowStockAlert": "कम स्टॉक अलर्ट"
+  },
+  "customers": {
+    "title": "ग्राहक",
+    "addCustomer": "ग्राहक जोड़ें",
+    "name": "नाम",
+    "phone": "फोन",
+    "gstin": "जीएसटीआईएन",
+    "creditLimit": "क्रेडिट सीमा",
+    "ledger": "खाता बही",
+    "sendReminder": "अनुस्मारक भेजें"
+  },
+  "reports": {
+    "title": "रिपोर्ट",
+    "sales": "बिक्री रिपोर्ट",
+    "profitLoss": "लाभ और हानि",
+    "balanceSheet": "बैलेंस शीट",
+    "export": "निर्यात",
+    "fromDate": "से तारीख",
+    "toDate": "तक तारीख",
+    "branch": "शाखा"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "businessInfo": "व्यापार जानकारी",
+    "paymentGateway": "भुगतान गेटवे",
+    "languages": "भाषाएं",
+    "english": "अंग्रेजी",
+    "hindi": "हिंदी",
+    "bhojpuri": "भोजपुरी",
+    "notifications": "सूचनाएं",
+    "security": "सुरक्षा"
+  },
+  "navigation": {
+    "home": "होम",
+    "invoices": "इनवॉइस",
+    "products": "उत्पाद",
+    "customers": "ग्राहक",
+    "reports": "रिपोर्ट",
+    "settings": "सेटिंग्स"
+  }
+}
